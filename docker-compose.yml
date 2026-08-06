@@ -20,5 +20,6 @@ services:
     command: >
       -m /models/gemma-3-1b-it-q4_0.gguf
       -ngl 999
+      --api-key 123
       --host 0.0.0.0
       --port 8080

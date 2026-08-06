@@ -1,0 +1,29 @@
+info:
+  name: chat
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/v1/chat/completions
+  body:
+    type: json
+    data: |-
+      {
+        "model": "gemma",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Hola Gemma"
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "123"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
