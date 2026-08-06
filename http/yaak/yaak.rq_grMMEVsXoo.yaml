@@ -1,0 +1,33 @@
+type: http_request
+model: http_request
+id: rq_grMMEVsXoo
+createdAt: 2026-08-06T12:20:27.596213833
+updatedAt: 2026-08-06T12:23:02.515605473
+workspaceId: wk_3V5X8U4m4i
+folderId: fl_BNxSXSouH6
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: /health
+sortPriority: 0.0
+url: http://localhost:8080/health
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

@@ -1,0 +1,31 @@
+type: folder
+model: folder
+id: fl_BNxSXSouH6
+createdAt: 2026-08-06T12:22:58.122108695
+updatedAt: 2026-08-06T12:23:00.672634187
+workspaceId: wk_3V5X8U4m4i
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: api
+sortPriority: 1000.0
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0
+settingRequestMessageSize:
+  enabled: false
+  value: 67108864
