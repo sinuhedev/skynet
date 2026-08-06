@@ -1,0 +1,24 @@
+services:
+  llama:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    container_name: llama
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+    ports:
+      - "8080:8080"
+
+    volumes:
+      - ./models:/models
+
+    command: >
+      -m /models/gemma-3-1b-it-q4_0.gguf
+      -ngl 999
+      --host 0.0.0.0
+      --port 8080
