@@ -28,3 +28,8 @@ curl http://localhost:8080/v1/chat/completions \
   }' | jq
 
 ```
+
+## llama-cli
+```sh
+docker run --rm -it --gpus all -v ./models:/models ghcr.io/ggml-org/llama.cpp:light-cuda -m /models/gemma-3-1b-it-q4_0.gguf -ngl 999 --flash-attn on --ctx-size 8192 --conversation
+```
