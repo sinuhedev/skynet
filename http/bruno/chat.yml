@@ -10,11 +10,10 @@ http:
     type: json
     data: |-
       {
-        "model": "gemma",
         "messages": [
           {
             "role": "user",
-            "content": "Hola"
+            "content": "hola"
           }
         ]
       }

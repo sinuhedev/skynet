@@ -15,7 +15,7 @@ services:
       - "8080:8080"
 
     volumes:
-      - ./models:/models
+      - .docker/models:/models
 
     command: >
       -m /models/gemma-3-1b-it-q4_0.gguf
