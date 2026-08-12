@@ -13,7 +13,7 @@ http:
         "messages": [
           {
             "role": "user",
-            "content": "usa tool listar_archivos"
+            "content": "usa tool ping"
           }
         ]
       }

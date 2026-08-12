@@ -13,12 +13,12 @@ function createServer() {
   })
 
   server.registerTool(
-    'ping',
+    'ping-mcp',
     {
-      description: 'ping pong'
+      description: 'ping-pong-mcp'
     },
     async () => ({
-      content: [{ type: 'text', text: 'pong mcp' }]
+      content: [{ type: 'text', text: 'pong-mcp' }]
     })
   )
 
