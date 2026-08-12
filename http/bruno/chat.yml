@@ -5,7 +5,7 @@ info:
 
 http:
   method: POST
-  url: http://localhost:8080/v1/chat/completions
+  url: http://localhost:9931/v1/chat/completions
   body:
     type: json
     data: |-
@@ -13,7 +13,7 @@ http:
         "messages": [
           {
             "role": "user",
-            "content": "hola"
+            "content": "usa tool listar_archivos"
           }
         ]
       }

@@ -3,6 +3,9 @@ services:
     image: ghcr.io/ggml-org/llama.cpp:server-cuda
     container_name: llama
 
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
     deploy:
       resources:
         reservations:
@@ -18,8 +21,11 @@ services:
       - .docker/models:/models
 
     command: >
-      -m /models/gemma-3-1b-it-q4_0.gguf
-      -ngl 999
-      --api-key localhost
+      -m /models/qwen2.5-7b-instruct-q3_k_m.gguf
+      --ui-mcp-proxy
       --host 0.0.0.0
       --port 9931
+      --jinja
+      -ngl 12
+      -c 2048
+      --temp 0.2

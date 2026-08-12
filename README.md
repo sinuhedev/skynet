@@ -6,8 +6,13 @@ https://llama.app/
 docker compose up
 ```
 
-# model gemma-3-1b-it-q4_0.gguf
-https://huggingface.co/google/gemma-3-1b-it-qat-q4_0-gguf/tree/main
+# models
+
+https://huggingface.co/google/gemma-3-1b-it-qat-q4_0-gguf/blob/main/gemma-3-1b-it-q4_0.gguf
+
+https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/blob/main/qwen2.5-7b-instruct-q3_k_m.gguf
+
+https://huggingface.co/Qwen/Qwen3-4B-GGUF/blob/main/Qwen3-4B-Q4_K_M.gguf
 
 
 ```sh
@@ -22,7 +27,7 @@ curl http://localhost:8080/v1/chat/completions \
     "messages": [
       {
         "role": "user",
-        "content": "Hola Gemma"
+        "content": "Hola"
       }
     ]
   }' | jq
