@@ -1,0 +1,14 @@
+{
+	"name": "llama-mcp-agent",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "node agent.js 'ping-mcp'"
+	},
+	"keywords": [],
+	"type": "module",
+	"dependencies": {
+		"@modelcontextprotocol/client": "2.0.0"
+	}
+}
