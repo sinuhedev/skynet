@@ -3,8 +3,10 @@ services:
     image: ghcr.io/ggml-org/llama.cpp:server-cuda
     container_name: llama
 
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
+    # extra_hosts:
+    #   - "host.docker.internal:host-gateway"
+
+    network_mode: host
 
     deploy:
       resources:
